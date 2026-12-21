@@ -1,6 +1,6 @@
 module github.com/buger/goreplay
 
-go 1.21
+go 1.24
 
 require (
 	github.com/Shopify/sarama v1.38.1
@@ -11,7 +11,7 @@ require (
 	github.com/klauspost/compress v1.16.5 // indirect
 	github.com/mattbaird/elastigo v0.0.0-20170123220020-2fe47fd29e4b
 	github.com/stretchr/testify v1.8.2
-	github.com/xdg-go/scram v1.1.2
+	github.com/xdg-go/scram v1.4.1
 	golang.org/x/net v0.34.0
 	golang.org/x/sys v0.29.0
 	k8s.io/apimachinery v0.27.1
@@ -58,8 +58,7 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/rcrowley/go-metrics v0.0.0-20201227073835-cf1acfcdf475 // indirect
 	github.com/smartystreets/goconvey v1.7.2 // indirect
-	github.com/xdg-go/pbkdf2 v1.0.0 // indirect
-	github.com/xdg-go/stringprep v1.0.4 // indirect
+	github.com/xdg-go/stringprep v1.0.5 // indirect
 	golang.org/x/crypto v0.32.0 // indirect
 	golang.org/x/oauth2 v0.8.0 // indirect
 	golang.org/x/term v0.28.0 // indirect
